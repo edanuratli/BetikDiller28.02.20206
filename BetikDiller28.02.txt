@@ -1,0 +1,46 @@
+Edanur ATLI
+-----------------------------------------------------------------
+
+url='https://www.milligazete.com.tr/arsiv/2021-07-'
+for i in range (1,30,1):
+    print(url+str(i))
+
+ÇIKTI=(1'den 29'a kadar)
+https://www.milligazete.com.tr/arsiv/2021-07-1
+.
+.
+https://www.milligazete.com.tr/arsiv/2021-07-29
+
+------------------------------------------------------------------
+url='https://www.milligazete.com.tr/arsiv/2021-07-'
+for i in range (1,30,1):
+    if i<10:
+        print(url+'0'+str(i))
+    else:
+        print(url+str(i))
+
+-------------------------------------------------------------------
+url='https://www.milligazete.com.tr/arsiv/2021-07-'
+def tarih_yaz(gun):
+    for i in range (1,gun+1,1):
+        if i<10:
+            print(url+'0'+str(i))
+        else:
+            print(url+str(i))
+tarih_yaz(28)
+
+ÇIKTI:(1'den 28'a kadar)
+https://www.milligazete.com.tr/arsiv/2021-07-1
+.
+.
+https://www.milligazete.com.tr/arsiv/2021-07-28
+----------------------------------------------------------------
+gülsenem:'12:16 ABD ve İrana saldırdı Netanyahudan ilk açıklama'
+
+
+tkm=gülsenem.split('!')
+tkm2=gülsenem.split(' ')
+
+print(tkm)
+print(tkm2)
+----------------------------------------------------------------
